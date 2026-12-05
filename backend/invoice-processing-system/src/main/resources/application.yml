@@ -29,10 +29,11 @@ spring:
 app:
   frontend-url: ${FRONTEND_URL:http://localhost:5173}
   upload-dir: ${APP_UPLOAD_DIR:./uploads}
-  azure:
-    endpoint: ${AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT:}
-    key: ${AZURE_DOCUMENT_INTELLIGENCE_KEY:}
-    mock-mode: ${APP_AZURE_MOCK_MODE:true}
+  parserbee:
+    api-url: ${PARSERBEE_API_URL:https://app.parserbee.com/api/v1/extract}
+    api-key: ${PARSERBEE_API_KEY:}
+    template-id: ${PARSERBEE_TEMPLATE_ID:}
+    mock-mode: ${APP_AI_MOCK_MODE:true}
   validation:
     confidence-threshold: 0.85
     rounding-tolerance: 0.05
