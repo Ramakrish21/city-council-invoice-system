@@ -3,6 +3,8 @@ package com.citycouncil.invoice_processing_system.entity;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 @Entity
 @Table(
     name = "approval_history",
@@ -16,6 +18,7 @@ public class ApprovalHistory {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "invoice_id", nullable = false)
+    @JsonIgnore
     private Invoice invoice;
 
     @Column(name = "action", nullable = false, length = 50)

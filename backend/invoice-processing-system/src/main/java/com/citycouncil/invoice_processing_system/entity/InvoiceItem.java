@@ -3,6 +3,8 @@ package com.citycouncil.invoice_processing_system.entity;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 @Entity
 @Table(name = "invoice_items")
 public class InvoiceItem {
@@ -13,6 +15,7 @@ public class InvoiceItem {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "invoice_id", nullable = false)
+    @JsonIgnore
     private Invoice invoice;
 
     @Column(name = "description", length = 500)
