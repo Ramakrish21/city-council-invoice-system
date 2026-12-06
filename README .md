@@ -91,6 +91,7 @@ The City Council Invoice Processing System is a full-stack web application that 
                       |
                       v
                   MySQL DB
+```
 
 ## Application Workflow
 
