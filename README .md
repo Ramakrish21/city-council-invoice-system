@@ -189,37 +189,6 @@ I also developed and tested the invoice review, validation, duplicate detection,
 
 For verification, I compare the extracted information with the original invoice document, including invoice number, vendor name, dates, line items, subtotal, tax, and total amount.
 
-The detailed test cases, extraction errors, and verification results are documented separately in `VERIFICATION_LOG.md`.
+The detailed test cases, extraction errors, and verification results are documented separately in [**View Detailed Verification Log (VERIFICATION_LOG.md)**](VERIFICATION_LOG.md).
 
 The verification set should include at least five invoices, covering standard invoices, scanned or low-quality invoices, missing fields, inconsistent totals, and potential duplicates.
-
-## How I Used AI Tools
-
-I used AI coding assistance during the development process to:
-
-- Understand the challenge requirements and plan the application architecture.
-- Learn and implement Spring Boot REST API concepts.
-- Review Java backend services, DTOs, and entity relationships.
-- Review React components and frontend workflows.
-- Troubleshoot API upload and database issues.
-- Improve invoice validation and duplicate detection logic.
-- Prepare project documentation.
-
-ParserBee AI was integrated into the application for invoice data extraction.
-
-I reviewed and adapted AI-generated suggestions to fit the application and tested the implemented functionality using Postman and MySQL.
-
-AI is used as an extraction and development assistant. The invoice approval process remains under human control.
-
-## What I'd Do Next With More Time
-
-- Test invoice extraction with a larger collection of real-world invoices.
-- Improve extraction accuracy for low-quality scanned documents.
-- Add field-level confidence indicators to help clerks identify uncertain values.
-- Add automated unit and integration tests.
-- Implement authentication and role-based access control.
-- Integrate purchase order verification with council records.
-- Improve secure document storage and retention.
-- Deploy the application using free hosting where feasible.
-- Integrate the application with the council's existing payment system.
-- Add additional audit and reporting features.

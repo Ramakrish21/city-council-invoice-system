@@ -32,7 +32,7 @@ The main objective was to verify invoice upload, AI-based data extraction, backe
 
 **Screenshot:**
 
-![Invoice Upload](images/C:\Users\DELL\Downloads\city-council-invoice-system\images\Test -1.png)
+![Invoice Upload](images/images\Test -1.png)
 
 ### Test Case 2: Invoice PDF Upload
 
@@ -43,7 +43,7 @@ The main objective was to verify invoice upload, AI-based data extraction, backe
 
 **Screenshot:**
 
-![Invoice Upload](images/C:\Users\DELL\Downloads\city-council-invoice-system\images\Test --2.png)
+![Invoice Upload](images/images\Test --2.png)
 
 ### Test Case 3: Invoice PDF Upload
 
@@ -54,7 +54,7 @@ The main objective was to verify invoice upload, AI-based data extraction, backe
 
 **Screenshot:**
 
-![Invoice Upload](images/C:\Users\DELL\Downloads\city-council-invoice-system\images\Test - 3.png)
+![Invoice Upload](images/images\Test - 3.png)
 
 ### Test Case 4: Invoice Upload
 
@@ -65,7 +65,7 @@ The main objective was to verify invoice upload, AI-based data extraction, backe
 
 **Screenshot:**
 
-![Invoice Upload](images/C:\Users\DELL\Downloads\city-council-invoice-system\images\Test - 4.png)
+![Invoice Upload](images/images\Test - 4.png)
 
 ## 4. Additional Test Cases to Perform
 
