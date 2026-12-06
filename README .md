@@ -39,11 +39,11 @@ I did not have direct access to the city council's accounts team during developm
 
 ## What I built and how to run it
 
-### Application overview
+### Overview
 
 The City Council Invoice Processing System is a full-stack web application that automates invoice data extraction and supports the invoice review workflow.
 
-### Technology stack
+### Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -54,7 +54,7 @@ The City Council Invoice Processing System is a full-stack web application that 
 | API testing | Postman |
 | Version control | Git and GitHub |
 
-### Main features
+### Key Features
 
 - Upload supplier invoice PDFs.
 - Extract structured invoice information using ParserBee AI.
@@ -68,7 +68,7 @@ The City Council Invoice Processing System is a full-stack web application that 
 - Store invoice records and line items in MySQL.
 - Maintain review and approval history.
 
-### Application architecture
+### Architecture
 
 ```text
                  Accounts Clerk
@@ -91,11 +91,12 @@ The City Council Invoice Processing System is a full-stack web application that 
                       |
                       v
                   MySQL DB
-```
+
+## Application Workflow
 
 ParserBee AI extracts invoice information. The backend performs validation and duplicate checks. The accounts clerk reviews the extracted information before making an approval decision.
 
-### Prerequisites
+## Prerequisites
 
 - Java 21
 - Node.js and npm
@@ -103,7 +104,7 @@ ParserBee AI extracts invoice information. The backend performs validation and d
 - Git
 - ParserBee account and API credentials
 
-### Database setup
+## 1. Database Setup
 
 Create the database in MySQL:
 
@@ -117,7 +118,7 @@ Configure the database connection details in the backend application configurati
 
 API keys and database passwords should be stored in environment variables and should not be committed to the repository.
 
-### Run the backend
+## 2. Run the Backend
 
 Open PowerShell from the project root:
 
@@ -137,13 +138,13 @@ Run the Spring Boot application:
 .\mvnw.cmd spring-boot:run
 ```
 
-Backend URL:
+**Backend URL:**
 
 ```text
 http://localhost:8080
 ```
 
-### Run the frontend
+## 3. Run the Frontend
 
 Open another terminal from the project root:
 
@@ -153,31 +154,31 @@ npm install
 npm run dev
 ```
 
-Frontend URL:
+**Frontend URL:**
 
 ```text
 http://localhost:5173
 ```
 
-### Test invoice upload using Postman
+## 4. Testing Upload with Postman
 
-Endpoint:
+**Endpoint:**
 
 ```http
 POST http://localhost:8080/api/invoices/upload
 ```
 
-Request configuration:
+**Request configuration:**
 
-- Select `Body`.
-- Choose `form-data`.
-- Set the key to `file`.
-- Select `File` as the key type.
-- Choose a supplier invoice PDF.
+1. Select `Body`.
+2. Choose `form-data`.
+3. Set the key to `file`.
+4. Select `File` as the key type.
+5. Choose a supplier invoice PDF.
 
 The backend receives the uploaded document, processes it through the invoice extraction workflow, and returns the extracted invoice information.
 
-## How I checked it works
+## How I Checked It Works
 
 I tested the invoice upload workflow locally using Postman and MySQL.
 
@@ -191,7 +192,7 @@ The detailed test cases, extraction errors, and verification results are documen
 
 The verification set should include at least five invoices, covering standard invoices, scanned or low-quality invoices, missing fields, inconsistent totals, and potential duplicates.
 
-## How I used AI tools
+## How I Used AI Tools
 
 I used AI coding assistance during the development process to:
 
@@ -209,7 +210,7 @@ I reviewed and adapted AI-generated suggestions to fit the application and teste
 
 AI is used as an extraction and development assistant. The invoice approval process remains under human control.
 
-## What I'd do next with more time
+## What I'd Do Next With More Time
 
 - Test invoice extraction with a larger collection of real-world invoices.
 - Improve extraction accuracy for low-quality scanned documents.
@@ -221,4 +222,3 @@ AI is used as an extraction and development assistant. The invoice approval proc
 - Deploy the application using free hosting where feasible.
 - Integrate the application with the council's existing payment system.
 - Add additional audit and reporting features.
-
