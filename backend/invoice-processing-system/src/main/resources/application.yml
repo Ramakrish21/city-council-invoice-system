@@ -31,9 +31,9 @@ app:
   upload-dir: ${APP_UPLOAD_DIR:./uploads}
   parserbee:
     api-url: ${PARSERBEE_API_URL:https://app.parserbee.com/api/v1/extract}
-    api-key: ${PARSERBEE_API_KEY:}
-    template-id: ${PARSERBEE_TEMPLATE_ID:}
-    mock-mode: ${APP_AI_MOCK_MODE:true}
+    api-key: ${PARSERBEE_API_KEY:pk_dhwjc0joo6fqum2xtiz2jqv00vwvlh4lyfbwkotamyshfidn}
+    template-id: ${PARSERBEE_TEMPLATE_ID:u0e58fsdu1681sz}
+    mock-mode: ${APP_AI_MOCK_MODE:false}
   validation:
     confidence-threshold: 0.85
     rounding-tolerance: 0.05
