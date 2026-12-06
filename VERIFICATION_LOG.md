@@ -54,7 +54,7 @@ The main objective was to verify invoice upload, AI-based data extraction, backe
 
 **Screenshot:**
 
-![Invoice Upload](images/images\Test - 3.png)
+![Invoice Upload](images/Test - 3.png)
 
 ### Test Case 4: Invoice Upload
 
