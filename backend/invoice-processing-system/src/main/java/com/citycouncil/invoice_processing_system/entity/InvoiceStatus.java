@@ -1,5 +1,6 @@
 package com.citycouncil.invoice_processing_system.entity;
 
+// Practice change: Learning Git branching and Pull Requests
 public enum InvoiceStatus {
     PROCESSING,
     EXTRACTED,
